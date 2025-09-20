@@ -27,6 +27,7 @@ export function OffersPage() {
       </div>
     </div>
 
+    <script type="module" src="/src/js/booking.js"></script>
     <script>
       // Inicializar filtros de ofertas
       window.initOffersFilter = function() {

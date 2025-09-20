@@ -106,7 +106,7 @@ export function OffersGrid() {
               <span class="text-gray-500 line-through ml-2">$${offer.originalPrice}</span>
               <span class="text-sm text-gray-600 block">por noche</span>
             </div>
-            <button class="btn-secondary" onclick="openBookingModal(${offer.id})">
+            <button class="btn-secondary" onclick="handleBooking(${offer.id}, '${offer.title}', ${offer.price})">
               Reservar
             </button>
           </div>
